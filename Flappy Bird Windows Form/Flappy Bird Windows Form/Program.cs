@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace Flappy_Bird_Windows_Form
 {
@@ -15,6 +15,7 @@ namespace Flappy_Bird_Windows_Form
         static void Main()
         {
             Application.EnableVisualStyles();
+            System.Windows.Forms.Application.SetDefaultFont (new System.Drawing.Font ("Microsoft Sans Serif", 8.25f));
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1());
         }

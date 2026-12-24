@@ -1,4 +1,4 @@
-namespace Flappy_Bird_Windows_Form
+﻿namespace Flappy_Bird_Windows_Form
 {
     partial class Form1
     {
@@ -29,12 +29,12 @@ namespace Flappy_Bird_Windows_Form
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.pipeTop = new Majorsilence.Forms.PictureBox();
-            this.pipeBottom = new Majorsilence.Forms.PictureBox();
-            this.flappyBird = new Majorsilence.Forms.PictureBox();
-            this.ground = new Majorsilence.Forms.PictureBox();
-            this.scoreText = new Majorsilence.Forms.Label();
-            this.gameTimer = new Majorsilence.Forms.Timer(this.components);
+            this.pipeTop = new System.Windows.Forms.PictureBox();
+            this.pipeBottom = new System.Windows.Forms.PictureBox();
+            this.flappyBird = new System.Windows.Forms.PictureBox();
+            this.ground = new System.Windows.Forms.PictureBox();
+            this.scoreText = new System.Windows.Forms.Label();
+            this.gameTimer = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.pipeTop)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pipeBottom)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.flappyBird)).BeginInit();
@@ -47,7 +47,7 @@ namespace Flappy_Bird_Windows_Form
             this.pipeTop.Location = new System.Drawing.Point(495, -59);
             this.pipeTop.Name = "pipeTop";
             this.pipeTop.Size = new System.Drawing.Size(100, 266);
-            this.pipeTop.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.StretchImage;
+            this.pipeTop.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pipeTop.TabIndex = 0;
             this.pipeTop.TabStop = false;
             // 
@@ -57,7 +57,7 @@ namespace Flappy_Bird_Windows_Form
             this.pipeBottom.Location = new System.Drawing.Point(362, 418);
             this.pipeBottom.Name = "pipeBottom";
             this.pipeBottom.Size = new System.Drawing.Size(109, 286);
-            this.pipeBottom.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.StretchImage;
+            this.pipeBottom.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pipeBottom.TabIndex = 1;
             this.pipeBottom.TabStop = false;
             // 
@@ -67,7 +67,7 @@ namespace Flappy_Bird_Windows_Form
             this.flappyBird.Location = new System.Drawing.Point(69, 228);
             this.flappyBird.Name = "flappyBird";
             this.flappyBird.Size = new System.Drawing.Size(82, 69);
-            this.flappyBird.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.StretchImage;
+            this.flappyBird.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.flappyBird.TabIndex = 2;
             this.flappyBird.TabStop = false;
             // 
@@ -77,7 +77,7 @@ namespace Flappy_Bird_Windows_Form
             this.ground.Location = new System.Drawing.Point(-16, 633);
             this.ground.Name = "ground";
             this.ground.Size = new System.Drawing.Size(655, 126);
-            this.ground.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.StretchImage;
+            this.ground.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.ground.TabIndex = 3;
             this.ground.TabStop = false;
             // 
@@ -85,7 +85,7 @@ namespace Flappy_Bird_Windows_Form
             // 
             this.scoreText.AutoSize = true;
             this.scoreText.BackColor = System.Drawing.Color.Moccasin;
-            this.scoreText.Font = new Majorsilence.Forms.Drawing.Font("Arial Narrow", 24F, Majorsilence.Forms.Drawing.FontStyle.Bold, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.scoreText.Font = new System.Drawing.Font("Arial Narrow", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.scoreText.Location = new System.Drawing.Point(181, 661);
             this.scoreText.Name = "scoreText";
             this.scoreText.Size = new System.Drawing.Size(122, 37);
@@ -101,7 +101,7 @@ namespace Flappy_Bird_Windows_Form
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Aqua;
             this.ClientSize = new System.Drawing.Size(622, 707);
             this.Controls.Add(this.scoreText);
@@ -111,8 +111,8 @@ namespace Flappy_Bird_Windows_Form
             this.Controls.Add(this.pipeTop);
             this.Name = "Form1";
             this.Text = "Flappy Bird Game - Moo ICT";
-            this.KeyDown += new Majorsilence.Forms.KeyEventHandler(this.gamekeyisdown);
-            this.KeyUp += new Majorsilence.Forms.KeyEventHandler(this.gamekeyisup);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.gamekeyisdown);
+            this.KeyUp += new System.Windows.Forms.KeyEventHandler(this.gamekeyisup);
             ((System.ComponentModel.ISupportInitialize)(this.pipeTop)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pipeBottom)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.flappyBird)).EndInit();
@@ -124,12 +124,12 @@ namespace Flappy_Bird_Windows_Form
 
         #endregion
 
-        private Majorsilence.Forms.PictureBox pipeTop;
-        private Majorsilence.Forms.PictureBox pipeBottom;
-        private Majorsilence.Forms.PictureBox flappyBird;
-        private Majorsilence.Forms.PictureBox ground;
-        private Majorsilence.Forms.Label scoreText;
-        private Majorsilence.Forms.Timer gameTimer;
+        private System.Windows.Forms.PictureBox pipeTop;
+        private System.Windows.Forms.PictureBox pipeBottom;
+        private System.Windows.Forms.PictureBox flappyBird;
+        private System.Windows.Forms.PictureBox ground;
+        private System.Windows.Forms.Label scoreText;
+        private System.Windows.Forms.Timer gameTimer;
     }
 }
 
